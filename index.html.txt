@@ -308,13 +308,13 @@
       <input type="text" id="new-password" placeholder="Hasło" />
       <div style="display:flex; gap:6px; margin-top:4px;">
         <button id="add-btn" style="flex:1; padding:8px; cursor:pointer;">Dodaj</button>
-        <button id="generate-btn" style="flex:1; padding:8px; cursor:pointer;">Generuj hasło</button>
+        <button id="te-btn" style="flex:1; padding:8px; cursor:pointer;">Generuj hasło</button>
       </div>
     </div>
   </div>
 
   <div class="container">
-    <h2>Generator Haseł</h2>
+    <h2>Otwocki Generator Haseł</h2>
     <div class="input-group">
       <div class="input-item">
         <label for="length">Długość hasła:</label>
@@ -718,6 +718,7 @@
   </script>
 </body>
 </html>
+
 
 
 
